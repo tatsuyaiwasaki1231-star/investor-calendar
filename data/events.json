@@ -2581,7 +2581,7 @@
   ],
   "syncCheckedAt": "2026-11-02 04:52 JST",
   "lastCoreWeaveCheckAt": "2026-11-02 04:52 JST",
-  "majorEarningsCheckedAt": "2026-11-30 20:14 JST",
+  "majorEarningsCheckedAt": "2026-12-01 08:14 JST",
   "japanIRSources": [
     {
       "symbol": "8035",
@@ -2615,7 +2615,7 @@
       "symbol": "4186",
       "name": "東京応化工業",
       "state": "ok",
-      "fullDates": 1,
+      "fullDates": 0,
       "newEvents": 0
     },
     {
@@ -2745,6 +2745,6 @@
       "newEvents": 0
     }
   ],
-  "japanIRCheckedAt": "2026-11-30 20:15 JST",
+  "japanIRCheckedAt": "2026-12-01 08:14 JST",
   "complianceReviewedAt": "2026-11-02"
 }
