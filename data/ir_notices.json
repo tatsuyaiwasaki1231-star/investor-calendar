@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01 08:14 JST",
+  "checkedAt": "2026-12-01 21:15 JST",
   "status": "ok",
   "sources": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "NVIDIA公式プレスリリースRSS",
       "status": "ok",
-      "matches": 2
+      "matches": 1
     }
   ],
   "notices": [
@@ -57,15 +57,6 @@
       "articlePublishedDate": "2026-10-29",
       "sourceName": "KLA公式IR RSS",
       "sourceUrl": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
-      "kind": "ir-news-not-earnings-date"
-    },
-    {
-      "company": "NVIDIA",
-      "symbol": "NVDA",
-      "title": "NVIDIAの決算関連IR更新（公式サイトで確認）",
-      "articlePublishedDate": "2026-10-29",
-      "sourceName": "NVIDIA公式プレスリリースRSS",
-      "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
       "kind": "ir-news-not-earnings-date"
     },
     {
@@ -150,7 +141,7 @@
       "kind": "ir-news-not-earnings-date"
     }
   ],
-  "lastSuccessAt": "2026-12-01 08:14 JST",
+  "lastSuccessAt": "2026-12-01 21:15 JST",
   "majorCompaniesSources": [
     {
       "name": "AMD / rss",
@@ -183,5 +174,5 @@
       "matches": 2
     }
   ],
-  "majorCompaniesCheckedAt": "2026-12-01 08:14 JST"
+  "majorCompaniesCheckedAt": "2026-12-01 21:15 JST"
 }
