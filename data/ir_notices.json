@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16 13:43 JST",
+  "checkedAt": "2026-12-17 04:53 JST",
   "status": "ok",
   "sources": [
     {
@@ -132,7 +132,7 @@
       "kind": "ir-news-not-earnings-date"
     }
   ],
-  "lastSuccessAt": "2026-12-16 13:43 JST",
+  "lastSuccessAt": "2026-12-17 04:53 JST",
   "majorCompaniesSources": [
     {
       "name": "AMD / rss",
@@ -146,8 +146,8 @@
     },
     {
       "name": "Lam Research / index.php",
-      "status": "ok",
-      "matches": 0
+      "status": "unavailable",
+      "detail": "HTTP Error 403: Forbidden"
     },
     {
       "name": "Meta / event.aspx",
@@ -165,5 +165,5 @@
       "matches": 2
     }
   ],
-  "majorCompaniesCheckedAt": "2026-12-16 13:43 JST"
+  "majorCompaniesCheckedAt": "2026-12-17 04:53 JST"
 }
