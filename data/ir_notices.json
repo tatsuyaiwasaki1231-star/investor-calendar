@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25 11:27 JST",
+  "checkedAt": "2026-12-26 02:12 JST",
   "status": "ok",
   "sources": [
     {
@@ -132,7 +132,7 @@
       "kind": "ir-news-not-earnings-date"
     }
   ],
-  "lastSuccessAt": "2026-12-25 11:27 JST",
+  "lastSuccessAt": "2026-12-26 02:12 JST",
   "majorCompaniesSources": [
     {
       "name": "AMD / rss",
@@ -165,5 +165,5 @@
       "matches": 2
     }
   ],
-  "majorCompaniesCheckedAt": "2026-12-25 11:27 JST"
+  "majorCompaniesCheckedAt": "2026-12-26 02:12 JST"
 }
