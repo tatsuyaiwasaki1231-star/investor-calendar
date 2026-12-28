@@ -6,7 +6,7 @@
     "fred": "公開再配信・保存に関する利用条件の確認のため、FRED API連携を停止",
     "coreweave": "Business Wire自動取得を停止（配信情報の保存・再配信に関する規約確認）",
     "majorEarnings": "公式RSS 5/6取得成功・新規決算日 0件",
-    "japanOfficialIR": "IRページ取得成功 22/23社、新規日程0件（要確認は別途）"
+    "japanOfficialIR": "IRページ取得成功 22/23社、新規日程1件（要確認は別途）"
   },
   "warnings": [
     "FRED由来の日程は公開JSONから除外。CPI・雇用統計などはBLS・BEA等の公式予定表で最新日程を確認してください。",
@@ -816,6 +816,23 @@
       "sourceUrl": "https://www.nyse.com/trade/hours-calendars",
       "detail": "ニューヨーク証券取引所の公式休場日。",
       "timeLabel": "終日"
+    },
+    {
+      "id": "jp-ir-285A-2026-12-28",
+      "date": "2026-12-28",
+      "time": "",
+      "marketDate": "2026-12-28",
+      "title": "キオクシアホールディングス Q3 決算発表予定（公式IR日付）",
+      "symbol": "285A",
+      "region": "JP",
+      "category": "earnings",
+      "importance": "high",
+      "confidence": "scheduled",
+      "sourceName": "キオクシアホールディングス公式IRカレンダー",
+      "sourceUrl": "https://www.kioxia-holdings.com/ja-jp/ir.html",
+      "detail": "企業公式IRカレンダーの将来の決算発表予定日を確認。時刻は未確認。日程変更があり得ます。",
+      "timeLabel": "発表時刻未確認",
+      "automated": true
     },
     {
       "id": "boj-summary-2026-12-28",
@@ -2632,7 +2649,7 @@
   ],
   "syncCheckedAt": "2026-11-02 04:52 JST",
   "lastCoreWeaveCheckAt": "2026-11-02 04:52 JST",
-  "majorEarningsCheckedAt": "2026-12-28 11:03 JST",
+  "majorEarningsCheckedAt": "2026-12-29 05:45 JST",
   "japanIRSources": [
     {
       "symbol": "8035",
@@ -2735,8 +2752,8 @@
       "symbol": "285A",
       "name": "キオクシアホールディングス",
       "state": "ok",
-      "fullDates": 0,
-      "newEvents": 0
+      "fullDates": 1,
+      "newEvents": 1
     },
     {
       "symbol": "3436",
@@ -2795,6 +2812,6 @@
       "newEvents": 0
     }
   ],
-  "japanIRCheckedAt": "2026-12-28 11:03 JST",
+  "japanIRCheckedAt": "2026-12-29 05:45 JST",
   "complianceReviewedAt": "2026-11-02"
 }
