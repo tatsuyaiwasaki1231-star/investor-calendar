@@ -2649,7 +2649,7 @@
   ],
   "syncCheckedAt": "2026-11-02 04:52 JST",
   "lastCoreWeaveCheckAt": "2026-11-02 04:52 JST",
-  "majorEarningsCheckedAt": "2026-12-29 13:11 JST",
+  "majorEarningsCheckedAt": "2026-12-30 02:54 JST",
   "japanIRSources": [
     {
       "symbol": "8035",
@@ -2752,7 +2752,7 @@
       "symbol": "285A",
       "name": "キオクシアホールディングス",
       "state": "ok",
-      "fullDates": 1,
+      "fullDates": 0,
       "newEvents": 0
     },
     {
@@ -2812,6 +2812,6 @@
       "newEvents": 0
     }
   ],
-  "japanIRCheckedAt": "2026-12-29 13:12 JST",
+  "japanIRCheckedAt": "2026-12-30 02:54 JST",
   "complianceReviewedAt": "2026-11-02"
 }
