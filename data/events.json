@@ -2649,7 +2649,7 @@
   ],
   "syncCheckedAt": "2026-11-02 04:52 JST",
   "lastCoreWeaveCheckAt": "2026-11-02 04:52 JST",
-  "majorEarningsCheckedAt": "2026-12-31 11:30 JST",
+  "majorEarningsCheckedAt": "2027-01-01 02:50 JST",
   "japanIRSources": [
     {
       "symbol": "8035",
@@ -2812,6 +2812,6 @@
       "newEvents": 0
     }
   ],
-  "japanIRCheckedAt": "2026-12-31 11:31 JST",
+  "japanIRCheckedAt": "2027-01-01 02:51 JST",
   "complianceReviewedAt": "2026-11-02"
 }
